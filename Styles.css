@@ -59,6 +59,7 @@ ul {
 li {
   border: 1px solid;
   padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
 }
 
 .entriesWrapper {
@@ -83,4 +84,60 @@ li {
   justify-content: space-between;
   margin: 0.5rem 0;
   padding: 0 1rem;
+}
+
+.progress {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.progress h3 {
+  font-size: 1.6rem;
+  font-weight: 300;
+}
+
+.progressCircleWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+#progressCircle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  /* background: conic-gradient(#70db70 50%, #2d3740 50%); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#progressCenter {
+  display: flex;
+  justify-content: center;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background: #1c262f;
+}
+
+#progressText {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: darkorange;
+  font-size: 5rem;
+}
+
+@media screen and (min-width: 800px) {
+  body {
+    width: 60%;
+  }
+
+  input[type="number"] {
+    width: 40%;
+  }
+
+  svg {
+    max-width: 50%;
+  }
 }

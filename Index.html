@@ -15,8 +15,6 @@
   <body>
     <div class="logo">
       <svg
-        width="383"
-        height="367"
         viewBox="0 0 383 367"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -58,27 +56,31 @@
         <section class="data">
           <div>
             <p>Total:</p>
-            <span id="total">0</span>
+            <span id="total">0 mile</span>
           </div>
           <div>
             <p>Average distance:</p>
-            <span id="avgDistance">0</span>
+            <span id="avgDistance">0 mile</span>
           </div>
           <div>
             <p>This weeks high:</p>
-            <span id="weekHigh">0</span>
+            <span id="weekHigh">0 mile</span>
           </div>
         </section>
 
-        <section class="progess">
+        <section class="progress">
           <h3>
-            Weekly target: <span id="progessTotal">0</span> /
-            <span id="target">xx</span> miles
+            Weekly target:
+            <span id="progressTotal">--</span> / <span id="target"></span> miles
           </h3>
         </section>
 
-        <div class="progressCircleWarpper">
-          <!--Todo-->
+        <div class="progressCircleWrapper">
+          <div id="progressCircle">
+            <div id="progressCenter">
+              <h2 id="progressText">0%</h2>
+            </div>
+          </div>
         </div>
       </div>
     </div>
